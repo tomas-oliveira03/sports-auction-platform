@@ -216,13 +216,3 @@ This is an academic project and is not ready for production:
 - Payment and delivery are shown as instructions; no payment is processed.
 - There are no automated tests.
 
-## Authors
-
-Developed by students of Universidade do Minho:
-
-| Name | GitHub |
-| --- | --- |
-| João Gomes Dias de Faria | [@JoaoGDFaria](https://github.com/JoaoGDFaria) |
-| Tomás Barbosa Oliveira | [@tomas-oliveira03](https://github.com/tomas-oliveira03) |
-| Hugo António Ramos | [@hramos04](https://github.com/hramos04) |
-| Diogo Pinto Araújo | [@diogoaraujo017](https://github.com/diogoaraujo017) |
