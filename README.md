@@ -194,24 +194,3 @@ An auction is `A decorrer` (running), `Vendido` (sold) or `Expirado` (ended with
 | `/{userID}/itemSold/{auctionID}` | Delivery details for a sold item |
 | `/{userID}/itemWon/{auctionID}` | Payment details for an item you won |
 
-## Design Mockups
-
-These are the original interface designs, not screenshots. The final application differs in some details.
-
-| Auction listing | Bidding |
-| --- | --- |
-| ![Mockup of the auction listing](mockups/Main%20Menu.png) | ![Mockup of the bidding page](mockups/Make%20Bid.png) |
-| **New listing** | **My bids** |
-| ![Mockup of the new listing form](mockups/AddItem.png) | ![Mockup of the bids page](mockups/MyBids.png) |
-
-All designs are in the [`mockups`](mockups) folder.
-
-## Known Limitations
-
-This is an academic project and is not ready for production:
-
-- Passwords are stored in plain text.
-- There are no session cookies or tokens. The user ID is part of the URL, and login state is a flag in the database, so anyone with the URL of a logged-in user can open that account.
-- An auction that reaches its closing date is only marked as sold or expired when someone opens a listing that includes it.
-- Payment and delivery are shown as instructions; no payment is processed.
-- There are no automated tests.
