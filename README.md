@@ -215,4 +215,3 @@ This is an academic project and is not ready for production:
 - An auction that reaches its closing date is only marked as sold or expired when someone opens a listing that includes it.
 - Payment and delivery are shown as instructions; no payment is processed.
 - There are no automated tests.
-
